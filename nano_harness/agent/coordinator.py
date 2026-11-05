@@ -12,8 +12,10 @@
 这是用户直接接触的"门面"Agent，负责最终交付体验。
 """
 
+from __future__ import annotations
 
-from ..harness import TaskContext
+from ..schema import TaskContext
+
 from .base import BaseAgent
 
 

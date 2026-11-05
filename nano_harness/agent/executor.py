@@ -9,10 +9,14 @@
 - Bash执行：运行Linux命令（带确认）
 - 错误处理：执行失败时的重试与降级
 """
+from __future__ import annotations
 
 from typing import Any
 
-from ..harness import TaskContext
+
+from ..schema import TaskContext
+
+
 from .base import BaseAgent
 
 

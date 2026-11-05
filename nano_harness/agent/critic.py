@@ -11,12 +11,16 @@
 
 这是反思循环(Reflection Loop)的核心组件，也是多智能体系统的高级技巧。
 """
+from __future__ import annotations
 
 from typing import Any
 
 from pydantic import BaseModel, Field
 
-from ..harness import TaskContext
+
+from ..schema import TaskContext
+
+
 from .base import BaseAgent
 
 

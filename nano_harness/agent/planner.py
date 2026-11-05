@@ -11,10 +11,14 @@
 - 生成结构化的执行计划
 """
 
-
+from __future__ import annotations
 from pydantic import BaseModel, Field
 
-from ..harness import TaskContext
+
+
+from ..schema import TaskContext
+
+
 from .base import BaseAgent
 
 
