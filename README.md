@@ -180,7 +180,7 @@ ______________________________________________________________________
 ### 从源码安装
 
 ```bash
-git clone https://github.com/DakeGinger/nano-harness.git
+git clone https://github.com/Duckherewegoo/nano-harness.git
 cd nano-harness
 
 # 核心依赖
@@ -208,7 +208,7 @@ pip install -e ".[dev]"
 
 ```bash
 # 1. 克隆项目
-git clone https://github.com/DakeGinger/nano-harness.git
+git clone https://github.com/Duckherewegoo/nano-harness.git
 cd nano-harness
 
 # 2. 安装依赖
